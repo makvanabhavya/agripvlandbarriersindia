@@ -1,0 +1,901 @@
+[
+ {
+  "name": "Andhra Pradesh",
+  "geo": [
+   "ANDHRA PRADESH"
+  ],
+  "region": "South",
+  "pathway": "C",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "ICE Policy 2024 s.5.3(d); NALA Repeal Act 20 of 2025",
+  "summary": "Deemed non-agricultural status on a one-time application, conversion fee waived. NALA Act repealed from 3 Sep 2025; Gram Panchayats now levy a conversion fee. No reconversion right after the project; the APGECL-only s.3(7) clause was repealed.",
+  "reversion": "Deemed NA under the ICE Policy has no reversion clause. The reconversion clause in NALA s.3(7) covered only APGECL land and was repealed in 2025.",
+  "links": [
+   {
+    "label": "ICE Policy 2024 handbook (APERC)",
+    "url": "https://aperc.gov.in/admin/upload/APICEPOLICY2024..pdf",
+    "kind": "official"
+   },
+   {
+    "label": "NALA Repeal Act 2025",
+    "url": "https://prsindia.org/files/bills_acts/bills_states/andhra-pradesh/2025/Bill29of2025AP.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act + policy",
+  "basis_note": "Conversion requirement removed by statute (Act 20 of 2025); deemed-NA status and fee waiver come from the ICE Policy 2024."
+ },
+ {
+  "name": "Bihar",
+  "geo": [
+   "BIHAR"
+  ],
+  "region": "East",
+  "pathway": "B",
+  "tribal": 1,
+  "lease": 1,
+  "sale": 1,
+  "policy": 2,
+  "instrument": "Conversion Act repealed by Bihar Act 18 of 2026 (from 3 Aug 2026)",
+  "summary": "Bihar repealed its 2010 Conversion Act from 3 Aug 2026, so no state permission is needed to put farmland to non-agricultural use (the 2012 solar exemption is now moot). A 2026 registration amendment adds a 'conversion deed' for agricultural-to-commercial use; whether solar counts is not settled.",
+  "links": [
+   {
+    "label": "Repeal Act 18 of 2026",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/bihar/2026/Act18of2026BR.pdf",
+    "kind": "gazette copy"
+   },
+   {
+    "label": "2012 amendment adding s.8(h)",
+    "url": "https://dlrs.bihar.gov.in/attachments/Act/26.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act",
+  "basis_note": "Conversion requirement removed by statute (Act 18 of 2026)."
+ },
+ {
+  "name": "Chhattisgarh",
+  "geo": [
+   "CHHATTISGARH"
+  ],
+  "region": "Central",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "CG Land Revenue Code ss.59, 172; s.165(6)",
+  "summary": "Diversion needs SDO permission and premium; no RE exemption. Total bar on tribal land transfer to non-tribals in notified areas.",
+  "links": [
+   {
+    "label": "CG Land Revenue Code (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/12752",
+    "kind": "official"
+   },
+   {
+    "label": "Code text",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/chhattisgarh/1959/ActNo20of1959CHG.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Goa",
+  "geo": [
+   "GOA"
+  ],
+  "region": "West",
+  "pathway": "B",
+  "tribal": 0,
+  "lease": 1,
+  "sale": 1,
+  "policy": 1,
+  "instrument": "Goa LRC s.30 proviso (2021)",
+  "summary": "NA permission does not apply to land used for solar power stations, but Regional Plan zoning under the TCP Act may still bite.",
+  "links": [
+   {
+    "label": "Goa Act 5 of 2021 (Official Gazette)",
+    "url": "https://www.goa.gov.in/wp-content/uploads/2025/10/Notification-%20No7-7-2021-LA-dated-17-02-2021.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act",
+  "basis_note": "Exemption is in the Land Revenue Code itself (s.30 proviso)."
+ },
+ {
+  "name": "Gujarat",
+  "geo": [
+   "GUJARAT"
+  ],
+  "region": "West",
+  "pathway": "A",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 3,
+  "instrument": "PM-KUSUM-A GR SLR/e-file/20/2022/B1 (30.01.2023)",
+  "summary": "Registered PM-KUSUM-A projects built on stilts need no NA conversion, so land stays agricultural. Other RE projects get deemed NA (GR of Apr 2023).",
+  "reversion": "Under the KUSUM-A stilt route the land stays agricultural. Under the 2023 deemed-NA GR it becomes NA, and no reversion route was found.",
+  "links": [
+   {
+    "label": "GERC page citing the KUSUM-A GRs",
+    "url": "https://gercin.org/?p=35667",
+    "kind": "official"
+   }
+  ],
+  "basis": "Government order",
+  "basis_note": "Revenue Department GR (2023). Statutory power relied on not yet confirmed."
+ },
+ {
+  "name": "Haryana",
+  "geo": [
+   "HARYANA"
+  ],
+  "region": "North",
+  "pathway": "B",
+  "tribal": 0,
+  "lease": 1,
+  "sale": 1,
+  "policy": 2,
+  "instrument": "Haryana Solar Policy 2016 CLU exemption",
+  "summary": "Solar projects exempt from land-use approval and related charges; KUSUM-A tenders allow stilt plants on agricultural land.",
+  "links": [
+   {
+    "label": "Haryana Solar Power Policy 2016 (HAREDA)",
+    "url": "https://hareda.gov.in/?p=9950",
+    "kind": "official"
+   },
+   {
+    "label": "Policy addenda",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3f80ff32e08a25270b5f252ce39522f72/uploads/2020/12/2020120921.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Policy",
+  "basis_note": "CLU exemption in the Solar Policy 2016. Notification under the planning Act not yet confirmed."
+ },
+ {
+  "name": "Jharkhand",
+  "geo": [
+   "JHARKHAND"
+  ],
+  "region": "East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 3,
+  "policy": 1,
+  "instrument": "CNT Act 1908 / SPT Act 1949",
+  "summary": "The 2017 CNT s.21 amendment was withdrawn, so the bar on non-agricultural use of tribal land stands. Effectively closed in tribal areas.",
+  "links": [
+   {
+    "label": "CNT Act 1908 (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/7796?locale=en",
+    "kind": "official"
+   },
+   {
+    "label": "Act text (LBSNAA)",
+    "url": "https://www.lbsnaa.gov.in/storage/uploads/pdf_data/1742472517_The%20Chota%20Nagpur%20Tenancy%20Act,1908.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Karnataka",
+  "geo": [
+   "KARNATAKA"
+  ],
+  "region": "South",
+  "pathway": "C",
+  "tribal": 1,
+  "lease": 1,
+  "sale": 1,
+  "policy": 1,
+  "instrument": "Karnataka LR Act s.95(10)",
+  "summary": "Land used for solar is deemed converted without a separate application, so status changes to non-agricultural automatically.",
+  "reversion": "Land is deemed converted under s.95(10); no reversion route was found.",
+  "links": [
+   {
+    "label": "Karnataka Land Revenue Act 1964",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/1964/1964KR12.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act",
+  "basis_note": "Deemed conversion is in the Land Revenue Act itself (s.95(10))."
+ },
+ {
+  "name": "Kerala",
+  "geo": [
+   "KERALA"
+  ],
+  "region": "South",
+  "pathway": "D",
+  "tribal": 1,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "Kerala Land Utilisation Order / KLR Act",
+  "summary": "Conversion needed; tight ceiling and leasing rules under the Kerala Land Reforms Act.",
+  "links": [
+   {
+    "label": "Kerala Land Reforms Act 1963 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15605/1/the_kerala_land_reforms_act%2C_1963_%28no.1_of_1964%29.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Madhya Pradesh",
+  "geo": [
+   "MADHYA PRADESH"
+  ],
+  "region": "Central",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "MP Land Revenue Code s.59, s.165(6)",
+  "summary": "Diversion required; tribal land transfer barred in notified areas.",
+  "links": [
+   {
+    "label": "MP Land Revenue Code 1959",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/madhya-pradesh/1959/1959MP20.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Maharashtra",
+  "geo": [
+   "MAHARASHTRA"
+  ],
+  "region": "West",
+  "pathway": "B",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 2,
+  "instrument": "Revenue Dept. circular (7 Aug 2025); MLRC s.63-1A",
+  "summary": "Circular removes NA permission for MSKVY, NCE Policy 2020 and Green Hydrogen projects. Purchases limited to occupancy Class-I land under the 2026 s.63-1A amendment.",
+  "reversion": "The 2026 s.63-1A amendment gives up to 15 years to start the stated use after a purchase; check the order's conditions.",
+  "links": [
+   {
+    "label": "Summary of 7 Aug 2025 circular (JSA)",
+    "url": "https://www.jsalaw.com/wp-content/uploads/2025/08/JSA-Prism-Projects-and-Infrastructure-August-2025-Maharashtra-Government-Circular.pdf",
+    "kind": "secondary"
+   }
+  ],
+  "basis": "Government order",
+  "basis_note": "Revenue Department circular (Aug 2025). Statutory power relied on not yet confirmed."
+ },
+ {
+  "name": "Punjab",
+  "geo": [
+   "PUNJAB"
+  ],
+  "region": "North",
+  "pathway": "B",
+  "tribal": 0,
+  "lease": 1,
+  "sale": 1,
+  "policy": 1,
+  "instrument": "Punjab NRSE Policy CLU exemption",
+  "summary": "CLU exemption for solar projects; land status after installation not specified.",
+  "links": [
+   {
+    "label": "NRSE Policy 2012 (PEDA)",
+    "url": "https://www.peda.gov.in/media/pdf/nrse%20pol%202012.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Policy",
+  "basis_note": "CLU exemption in the NRSE Policy. Notification under the planning Act not yet confirmed."
+ },
+ {
+  "name": "Rajasthan",
+  "geo": [
+   "RAJASTHAN"
+  ],
+  "region": "West",
+  "pathway": "D",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 2,
+  "instrument": "Rajasthan LR (Conversion) Rules; Nov 2026 Rules",
+  "summary": "Conversion still required (since 2 Nov 2026) though charges were waived; Tenancy Act s.42 restricts SC/ST transfers.",
+  "links": [
+   {
+    "label": "Rajasthan LR Act rules (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/18761",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Tamil Nadu",
+  "geo": [
+   "TAMIL NADU"
+  ],
+  "region": "South",
+  "pathway": "D",
+  "tribal": 1,
+  "lease": 1,
+  "sale": 1,
+  "policy": 1,
+  "instrument": "TN Change of Land Use (Agri to Non-agri, Non-planning Areas) Rules 2017, as amended 2025–26",
+  "summary": "Change of land use needs local-body/DTCP permission under the 2017 Rules; 2026 amendments dropped some Agriculture Dept. and Collector reports. No AgriPV category.",
+  "links": [
+   {
+    "label": "TN Change of Land Use Rules 2017 (G.O.79)",
+    "url": "https://kygcms.tn.gov.in/cms_migrated/document/GO/hud_e_79_2017.pdf",
+    "kind": "official"
+   },
+   {
+    "label": "2026 amendment (G.O.149)",
+    "url": "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/338_Ex_III_1a_2026.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Telangana",
+  "geo": [
+   "TELANGANA"
+  ],
+  "region": "South",
+  "pathway": "C",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "Clean & Green Energy Policy 2025",
+  "summary": "RE land reclassified as non-agricultural with no CLU permission needed; replaces the 2015 policy.",
+  "reversion": "RE land is reclassified as non-agricultural under the 2025 policy; no reversion route was found.",
+  "links": [
+   {
+    "label": "Policy notice (G.O.Ms.2, 11 Jan 2025)",
+    "url": "https://teamleaseregtech.com/updates/article/38573/telangana-clean-and-green-energy-policy-2025",
+    "kind": "secondary"
+   }
+  ],
+  "basis": "Policy",
+  "basis_note": "Reclassification in the Clean & Green Energy Policy 2025. Implementing G.O. not yet confirmed."
+ },
+ {
+  "name": "Uttar Pradesh",
+  "geo": [
+   "UTTAR PRADESH"
+  ],
+  "region": "North",
+  "pathway": "B",
+  "tribal": 1,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "UP Revenue Code 2006 s.94, s.80, s.98",
+  "summary": "s.94 allows solar leases; whether s.80 declaration is needed is unclear. s.98 restricts SC land sale and lease.",
+  "links": [
+   {
+    "label": "UP Revenue Code 2006 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/17001/1/revcodeenglish.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act",
+  "basis_note": "Route rests on the Revenue Code 2006 (s.94 lease, s.80 declaration)."
+ },
+ {
+  "name": "Puducherry",
+  "geo": [
+   "PUDUCHERRY"
+  ],
+  "region": "UT",
+  "pathway": "D",
+  "tribal": 0,
+  "lease": 1,
+  "sale": 1,
+  "policy": 1,
+  "instrument": "Puducherry Change of Land Use Regulations 2022 (amended 2026)",
+  "summary": "Conversion required; no RE-specific exemption found.",
+  "links": [
+   {
+    "label": "Puducherry Change of Land Use Regulations 2022",
+    "url": "https://styandptg.py.gov.in/2022/DECEMBER/EXTRAORDINARYPART-II/1/76-PART-II%20dated%2020-12-2022.pdf",
+    "kind": "official"
+   },
+   {
+    "label": "2026 amendment (G.O.15/2026-Hg)",
+    "url": "https://styandptg.py.gov.in/PA1%20R2%20Agri%20to%20Non%20Agri.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Chandigarh",
+  "geo": [
+   "CHANDIGARH"
+  ],
+  "region": "UT",
+  "pathway": "E",
+  "tribal": 0,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "Chandigarh Master Plan",
+  "summary": "Little agricultural land left and master-plan controls; effectively closed for field-scale AgriPV.",
+  "links": [],
+  "basis": "Act / rules",
+  "basis_note": "Master plan made under the Periphery Control and planning law."
+ },
+ {
+  "name": "Dadra & Nagar Haveli and Daman & Diu",
+  "geo": [
+   "DADRA & NAGAR HAVELI",
+   "DAMAN & DIU"
+  ],
+  "region": "UT",
+  "pathway": "D",
+  "tribal": 2,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "DNH Land Reforms Regulation 1971 (extended to Daman & Diu); Goa, Daman & Diu LR Code",
+  "summary": "NA permission required; tribal transfer restrictions in DNH.",
+  "links": [
+   {
+    "label": "DNH Land Reforms Regulation 1971 (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/19330",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Andaman & Nicobar Islands",
+  "geo": [
+   "ANDAMAN & NICOBAR"
+  ],
+  "region": "UT",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 2,
+  "sale": 3,
+  "policy": 1,
+  "instrument": "A&N Land Revenue & Land Reforms Regulation 1966; ANPATR 1956",
+  "summary": "Conversion required; tribal reserves closed to outsiders.",
+  "links": [
+   {
+    "label": "A&N LR & LR Regulation 1966 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/18989/1/1_9_6_6.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Lakshadweep",
+  "geo": [
+   "LAKSHADWEEP"
+  ],
+  "region": "UT",
+  "pathway": "E",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 3,
+  "policy": 0,
+  "instrument": "Laccadive Land Revenue & Tenancy Regulation",
+  "summary": "Tiny land base and transfer bars to non-islanders; effectively closed.",
+  "links": [
+   {
+    "label": "Laccadive LR & Tenancy Regulation 1965",
+    "url": "https://www.thc.nic.in/Central%20Governmental%20Regulations/Laccadive,%20Minicoy%20and%20Amindivi%20Islands%20Land%20Revenue%20and%20Tenancy%20Regulation,%201965.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Transfer bars in the Land Revenue and Tenancy Regulation."
+ },
+ {
+  "name": "Delhi",
+  "geo": [
+   "DELHI"
+  ],
+  "region": "UT",
+  "pathway": "B",
+  "tribal": 0,
+  "lease": 2,
+  "sale": 2,
+  "policy": 3,
+  "instrument": "MMKABY (Delhi agri-solar scheme); Delhi Land Reforms Act 1954",
+  "summary": "Elevated panels reportedly allowed under the scheme without altering farming; DLR Act otherwise restricts non-agricultural use.",
+  "links": [
+   {
+    "label": "Scheme document (Delhi Power Dept., What's New)",
+    "url": "https://eerem.delhi.gov.in/what-s-new",
+    "kind": "official"
+   }
+  ],
+  "basis": "Scheme",
+  "basis_note": "Agri-solar scheme (MMKABY); the Delhi Land Reforms Act is otherwise restrictive."
+ },
+ {
+  "name": "Himachal Pradesh",
+  "geo": [
+   "HIMACHAL PRADESH"
+  ],
+  "region": "North",
+  "pathway": "D",
+  "tribal": 1,
+  "lease": 2,
+  "sale": 3,
+  "policy": 1,
+  "instrument": "HP Tenancy & Land Reforms Act 1972, s.118",
+  "summary": "Prior permission for non-agricultural use; transfers to non-agriculturists need state permission.",
+  "links": [
+   {
+    "label": "HP Tenancy & Land Reforms Act 1972 (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/5723",
+    "kind": "official"
+   },
+   {
+    "label": "Act text with amendments",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/himachal-pradesh/1974/1974HP8.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Uttarakhand",
+  "geo": [
+   "UTTARAKHAND"
+  ],
+  "region": "North",
+  "pathway": "D",
+  "tribal": 1,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "UP ZA&LR Act (as adapted)",
+  "summary": "Approval needed for non-agricultural use; leases up to 30 years allowed with conditions.",
+  "links": [
+   {
+    "label": "UP ZA&LR Act with Uttaranchal adaptation (LBSNAA)",
+    "url": "https://www.lbsnaa.gov.in/storage/uploads/pdf_data/1742473156_The_U_P_Zamindari_Abolition_and_Land_Reforms_Act_1950.PDF",
+    "kind": "official"
+   },
+   {
+    "label": "Uttarakhand amendments (High Court)",
+    "url": "https://highcourtofuttarakhand.gov.in/u-p-act-amended-by-uttarakhand-government/",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Assam",
+  "geo": [
+   "ASSAM"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 2,
+  "lease": 1,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "Assam Agricultural Land (Reclassification and Transfer) Act 2015; Integrated Clean Energy Policy 2025 (reported withdrawn, Jul 2025)",
+  "summary": "Reclassification/NOC needed; the 2025 policy treats solar land as non-agricultural. Tribal belts and blocks restrict acquisition. The Assam Integrated Clean Energy Policy 2025 was reported withdrawn by cabinet decision in July 2025 (Reuters); the Assam Solar Power Promotion Policy 2025 has since been notified.",
+  "links": [
+   {
+    "label": "Reclassification guidance (Assam DLRAR)",
+    "url": "https://dlrar.assam.gov.in/taxonomy/term/6004",
+    "kind": "official"
+   },
+   {
+    "label": "Act 2015 (gazette copy)",
+    "url": "https://faolex.fao.org/docs/pdf/ind212030.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Odisha",
+  "geo": [
+   "ODISHA"
+  ],
+  "region": "East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 1,
+  "sale": 2,
+  "policy": 2,
+  "instrument": "Odisha Land Reform Act s.8A (conversion); Agri-PV Policy 2026 announced, not notified",
+  "summary": "Conversion under the Odisha Land Reform Act is still required. The announced Agri-PV Policy 2026 would keep land agricultural with at least 90% under cultivation, but it has no legal effect until notified; Odisha moves to pathway A only then. Gram Sabha consent needed in Scheduled Areas.",
+  "reversion": "Under current law the land is converted, with no route back to agricultural status. If the announced policy is notified, land would stay agricultural while at least 90% remains under cultivation.",
+  "links": [
+   {
+    "label": "Announcement of Agri-PV Policy 2026",
+    "url": "https://odishabytes.com/one-field-two-harvests-odisha-to-roll-out-indias-first-dedicated-agrivoltaics-policy/",
+    "kind": "secondary"
+   }
+  ],
+  "basis": "Act",
+  "basis_note": "Coded on current law. Announced policy recorded but does not change the pathway."
+ },
+ {
+  "name": "Tripura",
+  "geo": [
+   "TRIPURA"
+  ],
+  "region": "North-East",
+  "pathway": "E",
+  "tribal": 3,
+  "lease": 2,
+  "sale": 3,
+  "policy": 0,
+  "instrument": "State RE land guidelines",
+  "summary": "Fertile agricultural land cannot host solar; only certified degraded land.",
+  "links": [
+   {
+    "label": "Tripura NRE policy summary (CBIP)",
+    "url": "https://cbip.org/policies2019/PD_07_Dec_2018_Policies/Tripura/1%20Summary%20Tripura%20NRES%20Policy%20Draft%20.pdf",
+    "kind": "secondary"
+   }
+  ],
+  "basis": "Government guidelines",
+  "basis_note": "State RE land guidelines restrict solar to certified degraded land."
+ },
+ {
+  "name": "Arunachal Pradesh",
+  "geo": [
+   "ARUNACHAL PRADESH"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 3,
+  "policy": 0,
+  "instrument": "Arunachal Pradesh Conversion of Agricultural Land (Rural Areas) Rules 2011",
+  "summary": "Detailed conversion rules; converted land transferable only after 2 years; customary tenure.",
+  "links": [
+   {
+    "label": "Conversion Rules 2011 (Urban Dev. & Town Planning)",
+    "url": "https://arunachaltp.nic.in/legislation.html",
+    "kind": "official"
+   },
+   {
+    "label": "Land Settlement & Records Act 2000 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/11460/1/ap_land_settlement_and_records_act%2c2000_as_amended.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Jammu & Kashmir",
+  "geo": [
+   "JAMMU & KASHMIR"
+  ],
+  "region": "North",
+  "pathway": "D",
+  "tribal": 0,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "J&K Land Revenue Act Svt. 1996; Agricultural Land (Conversion) Regulations 2022",
+  "summary": "Portal-based land-use change with multi-department clearances and neighbour consent; saffron land restricted.",
+  "links": [
+   {
+    "label": "Services under J&K LR Act incl. CLU (Revenue Dept. circular)",
+    "url": "https://igr.jk.gov.in/files/Circular%20No.07.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Ladakh",
+  "geo": [
+   "LADAKH"
+  ],
+  "region": "North",
+  "pathway": "D",
+  "tribal": 2,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "J&K Land Revenue Act (as applied)",
+  "summary": "CLU via inter-departmental committee, Collector and Commissioner.",
+  "links": [],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Manipur",
+  "geo": [
+   "MANIPUR"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 2,
+  "policy": 0,
+  "instrument": "MLR&LR Act 1960",
+  "summary": "Conversion in valley areas; private leasing generally barred; hill land under customary law.",
+  "links": [
+   {
+    "label": "MLR&LR Act 1960 (India Code)",
+    "url": "https://www.indiacode.nic.in/handle/123456789/1531",
+    "kind": "official"
+   },
+   {
+    "label": "Act text (Tripura HC library)",
+    "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Manipur%20land%20Revenue%20and%20Land%20Reforms%20Act,%201960..pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Meghalaya",
+  "geo": [
+   "MEGHALAYA"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 2,
+  "sale": 3,
+  "policy": 1,
+  "instrument": "Meghalaya Transfer of Land (Regulation) Act 1971",
+  "summary": "District Councils and traditional authorities decide conversion; transfers need prior sanction.",
+  "links": [
+   {
+    "label": "Transfer of Land (Regulation) Act 1971 (Govt of Meghalaya)",
+    "url": "https://www.meghalaya.gov.in/meghalaya-transfer-land-regulation-act-1971",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Mizoram",
+  "geo": [
+   "MIZORAM"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 1,
+  "sale": 3,
+  "policy": 1,
+  "instrument": "Mizoram Land Revenue Act 2013",
+  "summary": "Formal reclassification needed; 2021 leasing Act does not cover hybrid use.",
+  "links": [
+   {
+    "label": "Mizoram (Land Revenue) Act 2013 (India Code)",
+    "url": "https://indiacode.nic.in/handle/123456789/8977?locale=en",
+    "kind": "official"
+   },
+   {
+    "label": "Gazette (Mizoram Assembly)",
+    "url": "https://mizoramassembly.in/storage/gazettes/February2021/S8B3WCtSXsNUgJck2nJw.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Nagaland",
+  "geo": [
+   "NAGALAND"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 3,
+  "policy": 0,
+  "instrument": "Nagaland Jhumland Act 1970",
+  "summary": "Customary tenure; tribal-to-non-tribal transfer prohibited without state approval.",
+  "links": [
+   {
+    "label": "Nagaland Jhumland Act 1970",
+    "url": "https://prsindia.org/files/bills_acts/acts_states/nagaland/1974/1974NL3.pdf",
+    "kind": "gazette copy"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "Sikkim",
+  "geo": [
+   "SIKKIM"
+  ],
+  "region": "North-East",
+  "pathway": "D",
+  "tribal": 3,
+  "lease": 3,
+  "sale": 3,
+  "policy": 0,
+  "instrument": "Sikkim Regulation of Transfer of Land Act 2005; Land Tenancy Act 2008",
+  "summary": "Transfer and lease to non-agriculturists barred without approval; tenants need Sikkim Subject certificate.",
+  "links": [
+   {
+    "label": "Regulation of Transfer of Land Act 2005 (Govt of Sikkim)",
+    "url": "https://www.sikkim.gov.in/uploads/Gazette/2005_THE_SIKKIM_REGULATION_OF_TRANSFER_OF_LAND_ACT_20221221.pdf",
+    "kind": "official"
+   },
+   {
+    "label": "Land Tenancy Act 2008 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/11304/1/2008-1.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ },
+ {
+  "name": "West Bengal",
+  "geo": [
+   "WEST BENGAL"
+  ],
+  "region": "East",
+  "pathway": "D",
+  "tribal": 2,
+  "lease": 2,
+  "sale": 2,
+  "policy": 1,
+  "instrument": "WB Land Reforms Act 1955, s.4C",
+  "summary": "Prior conversion needed; land can revert if not used for the stated purpose.",
+  "reversion": "Converted land can revert to agricultural status if it is not used for the purpose stated in the conversion order (WBLR Act).",
+  "links": [
+   {
+    "label": "Conversion under WBLR Act (Govt of WB)",
+    "url": "https://www.wb.gov.in/acts/act_land_conversion_of_land.pdf",
+    "kind": "official"
+   },
+   {
+    "label": "WBLR Act 1955 (India Code)",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/19116/1/32.pdf",
+    "kind": "official"
+   }
+  ],
+  "basis": "Act / rules",
+  "basis_note": "Conversion requirement is in the state land revenue law or rules made under it."
+ }
+]

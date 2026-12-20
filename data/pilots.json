@@ -1,0 +1,62 @@
+[
+ {
+  "name": "ICAR-CAZRI Jodhpur",
+  "state": "Rajasthan",
+  "lat": 26.25,
+  "lon": 73.02,
+  "type": "Research",
+  "year": 2017,
+  "note": "India's first agrivoltaic research system (inaugurated 2017).",
+  "src": "https://www.pv-magazine-india.com/2019/09/30/jodhpur-agrivoltaic-pilot-project-replicated"
+ },
+ {
+  "name": "ICAR-CAZRI RRS Bhuj",
+  "state": "Gujarat",
+  "lat": 23.25,
+  "lon": 69.67,
+  "type": "Research",
+  "year": 2017,
+  "note": "Second site of the CAZRI pilot.",
+  "src": "https://www.pv-magazine-india.com/2019/09/30/jodhpur-agrivoltaic-pilot-project-replicated"
+ },
+ {
+  "name": "Nawada village, Gaya",
+  "state": "Bihar",
+  "lat": 24.8,
+  "lon": 85.0,
+  "type": "Research",
+  "year": null,
+  "note": "Cornell TCI agrivoltaics installation.",
+  "src": "https://tci.cornell.edu/?p=8736"
+ },
+ {
+  "name": "Parbhani (ReNew 50 MW site)",
+  "state": "Maharashtra",
+  "lat": 19.27,
+  "lon": 76.77,
+  "type": "Commercial",
+  "year": null,
+  "note": "SunSeed APV, Kanoda Energy and GIZ setup within a 50 MW ReNew plant.",
+  "src": "https://thebetterindia.com/422191/agrivoltaics-projects-india-nashik-parbhani-delhi-issapur-solar-energy-generation-renewable-power"
+ },
+ {
+  "name": "Sahyadri Farms, Nashik",
+  "state": "Maharashtra",
+  "lat": 20.1,
+  "lon": 73.9,
+  "type": "Research",
+  "year": null,
+  "note": "Farmer-producer company pilot.",
+  "src": "https://thebetterindia.com/422191/agrivoltaics-projects-india-nashik-parbhani-delhi-issapur-solar-energy-generation-renewable-power"
+ },
+ {
+  "name": "Issapur, Delhi",
+  "state": "Delhi",
+  "lat": 28.58,
+  "lon": 76.92,
+  "type": "Research",
+  "year": null,
+  "note": "Agrivoltaic pilot in south-west Delhi.",
+  "src": "https://thebetterindia.com/422191/agrivoltaics-projects-india-nashik-parbhani-delhi-issapur-solar-energy-generation-renewable-power"
+ }
+]
